@@ -27,7 +27,7 @@
     --card-border: #374151;
     --card-hover-border: #60A5FA;
     --header-bg: rgba(17, 24, 39, 0.9);
-    --footer-bg: #030712;
+    --footer-bg: #111827;
     --primary-color: #60A5FA;
     --primary-hover: #3B82F6;
     --gradient-start: #60A5FA;
@@ -297,6 +297,7 @@ footer {
     color: var(--footer-text);
     padding: 3rem 1rem;
     margin-top: 4rem;
+    border-radius: 1rem 1rem 0 0;
 }
 
 .footer-content {
