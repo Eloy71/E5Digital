@@ -59,7 +59,7 @@ const projects = [
 
     { name: "Lou&Web", student: "Luis Guevara", image: "/img/logos/luis.jpg", brief: "Lou&Web", link: "https://imjustlou.github.io/Lou-Web/" },
 
-    { name: "Jezrael Tovar Agency", student: "Jezrael Tovar", image: "/img/logos/jezrael.jpg", brief: "Jezrael Tovar Agency", link: "https://jezrael01.github.io/Jezrael-Tovar-Agency/portafolio.html" }
+    { name: "Jezrael Tovar Agency", student: "Jezrael Tovar", image: "/img/logos/jezrael.jpg", brief: "Jezrael Tovar Agency", link: "https://jezrael01.github.io/Jezrael-Tovar-Agency/index.html" }
 ];
 
 function createProjectCard(project) {
