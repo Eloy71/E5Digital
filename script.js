@@ -55,7 +55,7 @@ const projects = [
 
     { name: "Gabriel Flores Marketing", student: "Gabriel Flores", image: "/img/logos/gabrielflores.jpg", brief: "Gabriel Flores Marketing", link: "https://ganemix.github.io/gfmarketing/" },
 
-    { name: "Matías Martinez", student: "Matías Martinez", image: "/img/logos/matias.jpg", brief: "Matías Martinez", link: "https://wallis.vercel.app/" },
+    { name: "Matías Martinez", student: "Matías Martinez", image: "/img/logos/matias.jpg", brief: "Matías Martinez", link: "https://wallis-one.vercel.app/" },
 
     { name: "Lou&Web", student: "Luis Guevara", image: "/img/logos/luis.jpg", brief: "Lou&Web", link: "https://imjustlou.github.io/Lou-Web/" },
 
